@@ -1,0 +1,9 @@
+{
+  "appId": "io.github.swowanders.applebasictohtmlconverter",
+  "appName": "Apple II Converter",
+  "webDir": "www",
+  "backgroundColor": "#000000",
+  "android": {
+    "allowMixedContent": false
+  }
+}
